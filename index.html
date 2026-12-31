@@ -1,149 +1,475 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Miswak Dental Care | Coming Soon</title>
+  <title>Miswak Dental Clinic | Batu Caves, Selangor</title>
 
   <meta name="description"
-        content="Miswak Dental Care – Healthy Teeth, Beautiful Smiles. Our new website is coming soon.">
+    content="Visit Miswak Dental Clinic at Taman Paragon Utama, Batu Caves, Selangor. Contact us or book your dental appointment through WhatsApp.">
+
+  <meta name="theme-color" content="#087e8b">
 
   <style>
-    * {
-      box-sizing: border-box;
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #087e8b;
+      --dark: #173b50;
+      --light: #f0fafa;
+      --text: #526879;
     }
+
+    html { scroll-behavior: smooth; }
 
     body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       font-family: Arial, sans-serif;
-      text-align: center;
-      background: linear-gradient(135deg, #f5fbff, #e4f5f4);
-      color: #183b59;
-      padding: 20px;
+      color: var(--dark);
+      line-height: 1.6;
+      background: white;
     }
+
+    a { text-decoration: none; }
 
     .container {
-      width: 100%;
-      max-width: 650px;
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
       background: white;
-      padding: 45px 30px;
-      border-radius: 20px;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 12px #0000000c;
     }
 
-    .logo {
-      font-size: 30px;
+    nav {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--primary);
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--dark);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      background: var(--primary);
+      color: white;
+      border-radius: 7px;
       font-weight: bold;
-      color: #087e8b;
-      letter-spacing: 2px;
+      transition: .2s;
     }
 
-    .icon {
-      font-size: 70px;
-      margin: 25px 0;
+    .btn:hover { background: #05636d; }
+
+    .hero {
+      background: linear-gradient(120deg, #eafafa, #f7fcff);
+      padding: 85px 0;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .eyebrow {
+      color: var(--primary);
+      font-weight: bold;
+      margin-bottom: 15px;
     }
 
     h1 {
-      font-size: 38px;
-      margin: 15px 0;
-      color: #183b59;
+      font-size: clamp(36px, 5vw, 55px);
+      line-height: 1.15;
+      margin-bottom: 22px;
     }
 
-    .tagline {
-      color: #087e8b;
-      font-weight: bold;
-      font-size: 21px;
-    }
-
-    p {
+    .hero p {
+      color: var(--text);
       font-size: 18px;
-      line-height: 1.7;
-      color: #526879;
+      margin-bottom: 28px;
     }
 
-    .status {
-      display: inline-block;
-      padding: 12px 25px;
-      background: #087e8b;
-      color: white;
-      border-radius: 30px;
+    .rating {
+      margin-top: 25px;
+      color: #9b6b00;
       font-weight: bold;
-      margin-top: 15px;
+    }
+
+    section { padding: 75px 0; }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .section-description {
+      text-align: center;
+      max-width: 650px;
+      color: var(--text);
+      margin: 0 auto 40px;
+    }
+
+    .about {
+      background: white;
+    }
+
+    .about-content {
+      max-width: 750px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .features {
+      background: var(--light);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px #00000008;
+    }
+
+    .card-icon {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 { margin-bottom: 10px; }
+
+    .card p { color: var(--text); }
+
+    .appointment {
+      background: linear-gradient(120deg, #087e8b, #07566d);
+      color: white;
+      text-align: center;
+    }
+
+    .appointment p {
+      margin: 15px auto 25px;
+      max-width: 600px;
+      color: #e3f8f8;
+    }
+
+    .appointment .btn {
+      background: white;
+      color: var(--primary);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+    }
+
+    .contact-info p {
+      margin: 15px 0;
+      color: var(--text);
+    }
+
+    .contact-info strong { color: var(--dark); }
+
+    .map {
+      width: 100%;
+      height: 320px;
+      border: 0;
+      border-radius: 12px;
     }
 
     footer {
-      margin-top: 40px;
-      font-size: 13px;
-      color: #718493;
+      background: #173b50;
+      color: white;
+      padding: 30px 0;
+      text-align: center;
     }
 
-    @media (max-width: 600px) {
-      .container {
-        padding: 30px 20px;
-      }
+    footer p {
+      font-size: 14px;
+      color: #d0e0e8;
+    }
 
-      h1 {
-        font-size: 28px;
-      }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: #25d366;
+      color: white;
+      padding: 15px 20px;
+      border-radius: 40px;
+      font-weight: bold;
+      box-shadow: 0 4px 15px #0003;
+      z-index: 20;
+    }
 
-      .logo {
-        font-size: 22px;
+    @media(max-width: 750px) {
+      .nav-links { display: none; }
+      .hero { padding: 65px 0; }
+      .cards, .contact-grid {
+        grid-template-columns: 1fr;
       }
-
-      p {
-        font-size: 16px;
-      }
+      section { padding: 55px 0; }
+      .section-title { font-size: 27px; }
     }
   </style>
 </head>
 
 <body>
 
-  <main class="container">
+<header>
+  <nav class="container">
+    <a class="brand" href="#">🦷 MISWAK DENTAL CLINIC</a>
 
-    <div class="logo">
-      MISWAK DENTAL CARE
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#care">Dental Care</a>
+      <a href="#contact">Contact</a>
     </div>
 
-    <div class="icon">🦷</div>
+    <a class="btn" href="https://wa.me/601127571620?text=Hello%20Miswak%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment.">
+      Book Appointment
+    </a>
+  </nav>
+</header>
 
-    <h1>Something Beautiful Is Coming Soon!</h1>
+<main>
 
-    <p class="tagline">
-      Healthy Teeth. Beautiful Smiles.
-    </p>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
 
-    <p>
-      We're preparing something special for you.
-      Our new website is coming soon!
-    </p>
+        <div class="eyebrow">WELCOME TO MISWAK DENTAL CLINIC</div>
 
-    <p>
-      Discover a better way to care for your smile.
-      Stay tuned!
-    </p>
+        <h1>Healthy Teeth.<br>Beautiful Smiles.</h1>
 
-    <div class="status">
-      Coming Soon
+        <p>
+          Your smile deserves care and attention.
+          Visit Miswak Dental Clinic in Batu Caves,
+          Selangor, for your dental care needs.
+        </p>
+
+        <a class="btn"
+           href="https://wa.me/601127571620?text=Hello%20Miswak%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment.">
+          💬 Book via WhatsApp
+        </a>
+
+        <a class="btn"
+           style="background:white;color:#087e8b;border:1px solid #087e8b;margin-left:8px"
+           href="tel:+601127571620">
+          📞 Call Us
+        </a>
+
+        <div class="rating">★★★★★ 4.7 / 5 · 185 Google Reviews</div>
+
+      </div>
     </div>
+  </section>
 
-    <footer>
-      &copy; <span id="year"></span>
-      Miswak Dental Care. All rights reserved.
-    </footer>
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-content">
 
-  </main>
+        <h2 class="section-title">About Miswak Dental Clinic</h2>
 
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-  </script>
+        <p class="section-description">
+          Welcome to Miswak Dental Clinic.
+          We are located at Taman Paragon Utama,
+          Batu Caves, Selangor, Malaysia.
+
+          Contact our clinic to learn more about
+          our dental care services and arrange your visit.
+        </p>
+
+        <a class="btn"
+           href="https://www.google.com/maps/search/?api=1&query=Miswak+Dental+Clinic+Batu+Caves+Selangor">
+          📍 Get Directions
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="care">
+    <div class="container">
+
+      <h2 class="section-title">Your Smile Matters</h2>
+
+      <p class="section-description">
+        Have questions about your dental care?
+        Contact our clinic to enquire about available
+        treatments and appointment slots.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="card-icon">🦷</div>
+          <h3>Dental Consultation</h3>
+          <p>
+            Contact us to discuss your dental concerns
+            and arrange a consultation.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">✨</div>
+          <h3>Dental Care</h3>
+          <p>
+            Speak with our clinic about your dental
+            care requirements and available services.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">💙</div>
+          <h3>Patient Support</h3>
+          <p>
+            Our team can help you with appointment
+            enquiries and clinic information.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="appointment">
+    <div class="container">
+
+      <h2 class="section-title">Ready to Book Your Visit?</h2>
+
+      <p>
+        Contact Miswak Dental Clinic through WhatsApp.
+        Send your preferred date and time, and our team
+        can help confirm availability.
+      </p>
+
+      <a class="btn"
+         href="https://wa.me/601127571620?text=Hello%20Miswak%20Dental%20Clinic%2C%0A%0AI%20would%20like%20to%20book%20an%20appointment.%0A%0AName%3A%0APreferred%20Date%3A%0APreferred%20Time%3A%0AReason%20for%20Visit%3A%0A%0APlease%20let%20me%20know%20the%20available%20slots.%0AThank%20you.">
+        💬 Book Appointment on WhatsApp
+      </a>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+
+      <h2 class="section-title">Visit Our Clinic</h2>
+
+      <p class="section-description">
+        We look forward to hearing from you.
+        Contact us for directions and appointment enquiries.
+      </p>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+
+          <h3>Miswak Dental Clinic</h3>
+
+          <p>
+            📍 <strong>Address</strong><br>
+            20, Jalan Paragon Utama 1,<br>
+            Taman Paragon Utama,<br>
+            68100 Batu Caves,<br>
+            Selangor, Malaysia.
+          </p>
+
+          <p>
+            📞 <strong>Phone</strong><br>
+            <a href="tel:+601127571620">+60 11-2757 1620</a>
+          </p>
+
+          <p>
+            🕒 <strong>Opening Hours</strong><br>
+            10:00 AM – 7:00 PM<br>
+            Please contact the clinic to confirm
+            the operating days and availability.
+          </p>
+
+          <p>
+            ✉️ <strong>Email</strong><br>
+            <a href="mailto:Kpmiswak@gmail.com">
+              Kpmiswak@gmail.com
+            </a>
+          </p>
+
+          <a class="btn"
+             href="https://wa.me/601127571620?text=Hello%2C%20I%20have%20an%20enquiry%20about%20Miswak%20Dental%20Clinic.">
+            Contact on WhatsApp
+          </a>
+
+        </div>
+
+        <div>
+          <iframe
+            class="map"
+            src="https://maps.google.com/maps?q=20%2C%20Jalan%20Paragon%20Utama%201%2C%20Taman%20Paragon%20Utama%2C%2068100%20Batu%20Caves%2C%20Selangor%2C%20Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Miswak Dental Clinic location">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <h3>🦷 Miswak Dental Clinic</h3>
+    <p>Healthy Teeth. Beautiful Smiles.</p>
+    <p style="margin-top:12px">
+      © <span id="year"></span> Miswak Dental Clinic.
+      All Rights Reserved.
+    </p>
+  </div>
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/601127571620?text=Hello%20Miswak%20Dental%20Clinic%2C%20I%20would%20like%20to%20make%20an%20appointment."
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Book an appointment on WhatsApp">
+  ☎ WhatsApp
+</a>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
 
 </body>
 </html>
